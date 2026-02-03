@@ -1,0 +1,18 @@
+body {
+    background: white;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 50px;
+}
+
+li {
+    text-align:left;
+    font-size:20px;
+}
+
+.anchor-demo {
+    font-size: 20px;
+    font-weight:lighter; 
+}

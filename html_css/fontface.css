@@ -1,0 +1,17 @@
+@font-face {
+    src: url("harrypotter.ttf");
+    font-family: harrypotter;
+}
+
+h1 {
+    font-family: harrypotter;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* 
+WOFF2 (Web Open Font Format 2.0) is an alternative file format to TTF (TrueType Font), 
+specifically designed for web use. 
+It acts as a compressed, web-optimized container for TrueType (and OpenType) font data.  
+*/
